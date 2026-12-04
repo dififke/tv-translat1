@@ -1,0 +1,1 @@
+Gradle 8.7 مطلوب. يمكن توليد الـ wrapper بالأمر:  gradle wrapper --gradle-version 8.7
